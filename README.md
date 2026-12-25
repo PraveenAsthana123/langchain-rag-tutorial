@@ -1,47 +1,70 @@
-# Langchain RAG Tutorial
+# langchain-rag-tutorial
 
-## Install dependencies
+> Purpose: NOT DOCUMENTED in package.json. Add a one-line description.
 
-1. Do the following before installing the dependencies found in `requirements.txt` file because of current challenges installing `onnxruntime` through `pip install onnxruntime`. 
+> Generated from the repository code on 2026-12-24. Facts only; items marked NOT DOCUMENTED / NOT RUN were not found or not executed.
 
-    - For MacOS users, a workaround is to first install `onnxruntime` dependency for `chromadb` using:
+## At a glance
 
-    ```python
-     conda install onnxruntime -c conda-forge
-    ```
-    See this [thread](https://github.com/microsoft/onnxruntime/issues/11037) for additonal help if needed. 
+| Item | Status |
+|---|---|
+| Pages found | 0 |
+| API routes found | 0 |
+| Database | none detected |
+| Local AI (Ollama) referenced in code | no |
+| Tests present | NO TESTS FOUND |
+| CI workflow | no |
+| Dockerfile | no |
+| Lockfile | NO LOCKFILE |
+| Install + build (this audit) | NOT RUN (no package.json) |
+| Tailwind in dependencies | no |
 
-     - For Windows users, follow the guide [here](https://github.com/bycloudai/InstallVSBuildToolsWindows?tab=readme-ov-file) to install the Microsoft C++ Build Tools. Be sure to follow through to the last step to set the enviroment variable path.
+## Run it
 
-
-2. Now run this command to install dependenies in the `requirements.txt` file. 
-
-```python
-pip install -r requirements.txt
+```bash
+npm install
 ```
 
-3. Install markdown depenendies with: 
+Default URL: NOT DOCUMENTED (no -p in scripts)
 
-```python
-pip install "unstructured[md]"
+## Configuration
+
+Environment variable names read by the code (copy `.env.example`, fill values yourself; never commit secrets):
+
+- `OPENAI_API_KEY`
+
+## Pages
+
+
+## API routes
+
+None found.
+
+## Technology stack
+
+
+Full table with runtime, CI and schema: [docs/TECH_STACK.md](docs/TECH_STACK.md).
+
+## Architecture
+
+Context and container views: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md). Role views (solution, enterprise, security, GRC, strategy): [docs/architecture/](docs/architecture/).
+
+### Request flow
+
+```mermaid
+flowchart LR
+  B[Browser] --> P[Next.js page] --> R[API route]
 ```
 
-## Create database
+More: [docs/FLOWCHARTS.md](docs/FLOWCHARTS.md) and [docs/SEQUENCE_DIAGRAMS.md](docs/SEQUENCE_DIAGRAMS.md).
 
-Create the Chroma DB.
+## Known gaps
 
-```python
-python create_database.py
-```
+- No tests found.
+- No lockfile: builds are not reproducible.
+- No CI workflow.
+- Security review, load test and accessibility audit: NOT RUN.
 
-## Query the database
+## License
 
-Query the Chroma DB.
-
-```python
-python query_data.py "How does Alice meet the Mad Hatter?"
-```
-
-> You'll also need to set up an OpenAI account (and set the OpenAI key in your environment variable) for this to work.
-
-Here is a step-by-step tutorial video: [RAG+Langchain Python Project: Easy AI/Chat For Your Docs](https://www.youtube.com/watch?v=tcqEUSNCn8I&ab_channel=pixegami).
+Private repository. No licence granted.
